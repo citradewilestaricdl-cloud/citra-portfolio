@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nav-bg: #431426;
+  --color-nav-border: #6a3447;
+  --color-nav-active: #78344e;
+  --color-showcase: #50182b;
+  --color-display: #51192d;
+  --color-accent: #782340;
+  --color-accent-plate: #69253c;
+  --color-muted-plum: #613348;
+  --color-ink: #2f1b22;
+  --color-ink-muted: #665058;
+  --color-canvas: #fbf5f0;
+  --color-card: #fffcf8;
+  --color-blush-soft: #f2dfe3;
+  --color-blush-rose: #e5cbd1;
+  --color-blush-footer: #f3e3e6;
+  --color-blush-grad: #e3b9c3;
+  --color-hairline: #e8d3d4;
+  --color-dark-rose: #f8d4d9;
+  --color-dark-nav: #f3dfe3;
+  --color-dark-cream: #fff3e9;
+  --color-dark-cream-alt: #fff7ed;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --nav-height: 76px;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--nav-height);
+  font-family: var(--font-sans);
+  background-color: #fbf5f0;
+}
+
+body {
+  margin: 0;
+  background-color: #fbf5f0;
+  color: #2f1b22;
+  overflow-x: clip;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.133em;
+  text-transform: uppercase;
+}
+
+/* Exact section gradient washes mirroring the 11 Figma frames */
+.wash-hero {
+  background: linear-gradient(180deg, #ffffff 0%, #e3b9c3 89.423%);
+}
+.wash-about {
+  background: linear-gradient(180deg, #fffaf8 0%, #e3b9c3 100%);
+}
+.wash-skills {
+  background: linear-gradient(270deg, #e3b9c3 0%, #ffffff 50.962%);
+}
+.wash-org {
+  background: linear-gradient(180deg, #ffffff 0%, #e3b9c3 100%);
+}
+.wash-work {
+  background: linear-gradient(180deg, #ffffff 0%, rgba(227, 185, 195, 0.9) 50.962%);
+}
+.wash-hotel {
+  background: linear-gradient(270deg, #ffffff 0%, rgba(227, 185, 195, 0.8) 100%);
+}
+.wash-platforms {
+  background: linear-gradient(180deg, rgba(243, 223, 227, 0.5) 22.596%, #e3b9c3 100%);
+}
+.wash-impact {
+  background: linear-gradient(180deg, #ffffff 0%, #e3b9c3 100%);
+}
+.wash-certs {
+  background: linear-gradient(180deg, #ffffff 0%, rgba(227, 185, 195, 0.8) 90.865%);
+}
+.wash-creative {
+  background: linear-gradient(180deg, #ffffff 0%, #e3b9c3 100%);
+}
+.wash-contact {
+  background: linear-gradient(180deg, rgba(227, 185, 195, 0.6) 0%, #ffffff 72.596%);
+}
+
+@media (max-width: 767px) {
+  :root {
+    --nav-height: 68px;
+  }
+}
